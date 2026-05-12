@@ -22,4 +22,4 @@ def contact_form():
 
 if __name__ == '__main__':
     # Set debug=True for development; change to False for production
-    app.run(host = "0.0.0.0", port = 8000)
+    app.run(host = "0.0.0.0", port = 8000)// same port for local host Also
